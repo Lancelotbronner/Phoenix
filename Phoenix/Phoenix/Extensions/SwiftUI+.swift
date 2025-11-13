@@ -83,7 +83,7 @@ func ?? <T>(lhs: Binding<T?>, rhs: T) -> Binding<T> {
 }
 
 // In order to allow Date in @AppStorage
-extension Date: RawRepresentable {
+extension Date: @retroactive RawRepresentable {
 	public var rawValue: String {
 		self.timeIntervalSinceReferenceDate.description
 	}
